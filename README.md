@@ -29,5 +29,5 @@ Add this to your prometheus srcape file
 - job_name: "netgear-switch"
   static_configs:
       - targets:
-            - "[SWITCH IP]:[EXPORTER IP (inside .env)]"
+            - "[EXPORTER IP/localhost]:[EXPORTER IP (inside .env)]"
 ```
