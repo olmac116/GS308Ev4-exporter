@@ -1,0 +1,3 @@
+prometheus-client
+py-netgear-plus
+python-dotenv
