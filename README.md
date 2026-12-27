@@ -1,11 +1,11 @@
 # GS308Ev4 Exporter
 
-Allows you to scape a NETGEAR GS308Ev4 switch for prometheus<br><br>
+Allows you to scrape a NETGEAR GS308Ev4 switch for Prometheus<br><br>
 <b>Note: This has only been tested on the NETGEAR GS308Ev4 with firmware version V1.0.1.13</b>
 
 # Install
 
-The installer cretes a .venv, adds `exporter.py` to systemctl, and makes it auto start.
+The installer below creates a .venv, adds `exporter.py` to systemctl, and makes it auto start:
 
 ```bash
 # pull the repo
@@ -23,7 +23,7 @@ less install.sh
 
 ## Prometheus File
 
-Add this to your prometheus srcape file
+Add this to your Prometheus scrape file:
 
 ```yaml
 - job_name: "netgear-switch"
